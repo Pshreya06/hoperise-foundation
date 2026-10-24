@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | HopeRise Foundation</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@0.468.0"></script>
+
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span class="logo-icon"><i data-lucide="sprout"></i></span>
+
+        <div>
+            <h2>HopeRise</h2>
+            <small>Foundation</small>
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="mission.html">Mission & Vision</a>
+        <a href="programs.html">Programs</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+    <a href="volunteer.html" class="nav-button">
+        Join Us
+    </a>
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="page-hero contact-hero">
+
+    <div>
+
+        <p class="section-label">
+            GET IN TOUCH
+        </p>
+
+        <h1>
+            Let's start a<br>
+            conversation.
+        </h1>
+
+        <p>
+            Have a question, an idea or want to learn more
+            about HopeRise? We'd love to hear from you.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section section">
+
+    <div class="contact-wrapper">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <p class="section-label">
+                CONTACT US
+            </p>
+
+            <h2>
+                We'd love to<br>
+                hear from you.
+            </h2>
+
+            <p>
+                Whether you're interested in volunteering,
+                supporting our initiatives or simply learning
+                more about our work, feel free to reach out.
+            </p>
+
+
+            <div class="contact-details">
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Visit Us
+                        </h3>
+
+                        <p>
+                            HopeRise Foundation<br>
+                            Pune, Maharashtra<br>
+                            India
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">
+                        <i data-lucide="mail"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Email Us
+                        </h3>
+
+                        <p>
+                            hello@hoperise.org
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">
+                        <i data-lucide="phone"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Call Us
+                        </h3>
+
+                        <p>
+                            +91 98765 43210
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">
+                        <i data-lucide="clock-3"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Working Hours
+                        </h3>
+
+                        <p>
+                            Monday – Saturday<br>
+                            9:00 AM – 6:00 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form-card">
+
+            <p class="section-label">
+                SEND A MESSAGE
+            </p>
+
+            <h2>
+                How can we help?
+            </h2>
+
+
+            <form action="save_contact.php" method="post">
+
+
+                <div class="contact-form-group">
+
+                    <label for="contactName">
+                        Full Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="contact-form-group">
+
+                    <label for="contactEmail">
+                        Email Address *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="contact-form-group">
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <select id="subject" name="subject">
+
+                        <option value="">
+                            Select a subject
+                        </option>
+
+                        <option value="volunteer">
+                            Volunteering
+                        </option>
+
+                        <option value="donation">
+                            Donations
+                        </option>
+
+                        <option value="programs">
+                            Our Programs
+                        </option>
+
+                        <option value="events">
+                            Events
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="contact-form-group">
+
+                    <label for="contactMessage">
+                        Your Message *
+                    </label>
+
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="primary-button contact-submit"
+                >
+
+                    Send Message
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= MAP / LOCATION ================= -->
+
+<section class="location-section section">
+
+    <div class="location-box">
+
+        <div class="location-content">
+
+            <p class="section-label">
+                FIND US
+            </p>
+
+            <h2>
+                HopeRise Foundation
+            </h2>
+
+            <p>
+                Pune, Maharashtra, India
+            </p>
+
+            <p>
+                Our fictional community centre is imagined
+                as a welcoming space for volunteers, supporters
+                and community members.
+            </p>
+
+        </div>
+
+
+        <div class="map-placeholder">
+
+            <div class="map-pin">
+                <i data-lucide="map-pin"></i>
+            </div>
+
+            <h3>
+                Pune, Maharashtra
+            </h3>
+
+            <p>
+                HopeRise Community Centre
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CTA ================= -->
+
+<section class="volunteer">
+
+    <div>
+
+        <p class="section-label">
+            WANT TO HELP?
+        </p>
+
+        <h2>
+            Be part of the change.
+        </h2>
+
+        <p>
+            Your time, skills and support can help us
+            create meaningful opportunities.
+        </p>
+
+    </div>
+
+
+    <a href="volunteer.html" class="white-button">
+        Become a Volunteer
+    </a>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>
+            <i data-lucide="sprout"></i> HopeRise Foundation
+        </h2>
+
+        <p>
+            Small Steps. Big Change.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h3>
+            Quick Links
+        </h3>
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="events.html">Events</a>
+
+    </div>
+
+
+    <div>
+
+        <h3>
+            Get Involved
+        </h3>
+
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+
+    <div>
+
+        <h3>
+            Contact
+        </h3>
+
+        <p>
+            Pune, Maharashtra
+        </p>
+
+        <p>
+            hello@hoperise.org
+        </p>
+
+    </div>
+
+</footer>
+
+
+<div class="copyright">
+
+    © 2026 HopeRise Foundation |
+    Fictional NGO Project for CEP
+
+</div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
